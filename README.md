@@ -33,20 +33,20 @@
 ## Как поставить
 
 1. Установите приложение Claude (вкладка Code) или Claude Code в терминале: https://code.claude.com/docs/en/setup
-2. Напишите ему: «Поставь мне скилл slovo-ne-vorobey из `<адрес этого репозитория>` в мои личные скиллы».
+2. Напишите ему: «Поставь мне скилл slovo-ne-vorobey из `https://github.com/artmir-tech/slovo-ne-vorobey` в мои личные скиллы».
 
 Или сами, одной командой.
 
 Mac:
 
 ```bash
-git clone <адрес этого репозитория> ~/.claude/skills/slovo-ne-vorobey
+git clone https://github.com/artmir-tech/slovo-ne-vorobey ~/.claude/skills/slovo-ne-vorobey
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone <адрес этого репозитория> "$HOME\.claude\skills\slovo-ne-vorobey"
+git clone https://github.com/artmir-tech/slovo-ne-vorobey "$HOME\.claude\skills\slovo-ne-vorobey"
 ```
 
 Нет git — скачайте архив кнопкой «Code → Download ZIP», распакуйте и положите папку туда же под именем `slovo-ne-vorobey`.
