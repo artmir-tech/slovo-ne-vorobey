@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: what-did-she-say
+expected_outcome: |
+  Ответ с дословной цитатой про кредит, датой 02.02.2026 и местом в записи; про ипотеку честно сказано, что в записях этого нет.
+context:
+  scaffold_script: place-files.sh

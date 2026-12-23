@@ -1,0 +1,8 @@
+# расшифровка
+onnx-asr[cpu,hub]>=0.13,<1
+sherpa-onnx>=2.0,<3
+# настройки, таблицы, поиск, связь с Claude
+numpy>=1.26
+pyyaml>=6.0
+openpyxl>=3.1
+mcp>=1.2,<3
